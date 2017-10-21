@@ -1,8 +1,9 @@
-Welcome to the ospv_carshelter wiki!</br>
-Open source process to build a photovoltaic car shelter </br>
-Project presentation</br>
+# Welcome to the ospv_carshelter wiki! # 
+## Open source process to build a photovoltaic car shelter ## 
+## Project presentation ## 
 
 ![Ombrière INES](http://cannecy.free.fr/solar/ombriere_INES_C.jpg )
+
 A photovoltaic car chelter produces electricity, you can use this electricity for whatever you want, loading the batteries of your EV car or using an electric washing machine to wash your clothes. At a 45° latitude North, a 20 m² place shelter produce enough electricity (3000 kwh/year) to run 10,000 km per year with a Prius (requires 300W/km).
 In countries like France or Canada, it makes more sense to connect it to the grid to use 100 % of the produced electricity in the grid, if your car is connected, the electricity will go in the car battery, because it is the closest sink, if your car is not connected, it will be used by the closest user. Until solar energy provides 35 % of our needs, it is immediately used by the grid, no needs for storage.
 
@@ -34,6 +35,9 @@ Starting : October 11th, 2017. Participants : Christophe Parot Hadi Shamieh
 Sponsors :
 
 ![](http://cannecy.free.fr/solarcoach/style/sc_banner.PNG) 
+
 [Solar coach](http://solarcoach.eu)<br>
-![](http://cannecy.free.fr/solarcoach/style/viva_banner.PNG VIVAcoin)<br>
+
+![](http://cannecy.free.fr/solarcoach/style/viva_banner.PNG)
+
 [VIVAcoin](http://vivaco.in)
